@@ -1,0 +1,1 @@
+NAV = ["Mission Control", "1 \u00b7 CPU Scheduling", "2 \u00b7 Memory Management", "3 \u00b7 Deadlock Avoidance", "4 \u00b7 Disk Scheduling", "5 \u00b7 Linux Monitoring", "Progress & Achievements", "Help & About"]
